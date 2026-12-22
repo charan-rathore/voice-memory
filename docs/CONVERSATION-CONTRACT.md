@@ -167,7 +167,7 @@ question.
 
 ## Cut-over status
 
-Done (see `OWNER_EXPLAINER.md`):
+Done (see `OWNER-EXPLAINER.md`):
 
 - **Factual authority.** The canonical resolver (`resolveAnswer`) answers
   spoken requests by default, as it answers typed ones. Evidence: with it
