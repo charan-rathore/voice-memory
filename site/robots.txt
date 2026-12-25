@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://voice-memory-beige.vercel.app/sitemap.xml
